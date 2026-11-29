@@ -1,0 +1,24 @@
+[0.007s] Invoking command in '/home/liangquan/chapt3/topic_practice_ws/src/build/status_display': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/liangquan/chapt3/topic_practice_ws/install/status_publisher:/home/liangquan/chapt3/chapt3_ws/install/demo_python_topic:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/liangquan/chapt3/topic_practice_ws/src/build/status_display -- -j32 -l32
+[0.037s] [ 50%] [32mBuilding CXX object CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o[0m
+[0.530s] [100%] [32m[1mLinking CXX executable hello_qt[0m
+[0.767s] [100%] Built target hello_qt
+[0.773s] Invoked command in '/home/liangquan/chapt3/topic_practice_ws/src/build/status_display' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/liangquan/chapt3/topic_practice_ws/install/status_publisher:/home/liangquan/chapt3/chapt3_ws/install/demo_python_topic:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/liangquan/chapt3/topic_practice_ws/src/build/status_display -- -j32 -l32
+[0.778s] Invoking command in '/home/liangquan/chapt3/topic_practice_ws/src/build/status_display': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/liangquan/chapt3/topic_practice_ws/install/status_publisher:/home/liangquan/chapt3/chapt3_ws/install/demo_python_topic:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/liangquan/chapt3/topic_practice_ws/src/build/status_display
+[0.782s] -- Install configuration: ""
+[0.783s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/lib/status_display/hello_qt
+[0.783s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+[0.783s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+[0.783s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/ament_prefix_path.sh
+[0.783s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+[0.783s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/path.sh
+[0.783s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/path.dsv
+[0.784s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.bash
+[0.784s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.sh
+[0.784s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.zsh
+[0.784s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.dsv
+[0.784s] -- Up-to-date: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.dsv
+[0.784s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/packages/status_display
+[0.784s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+[0.784s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+[0.784s] -- Installing: /home/liangquan/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.xml
+[0.785s] Invoked command in '/home/liangquan/chapt3/topic_practice_ws/src/build/status_display' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/liangquan/chapt3/topic_practice_ws/install/status_publisher:/home/liangquan/chapt3/chapt3_ws/install/demo_python_topic:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/liangquan/chapt3/topic_practice_ws/src/build/status_display
